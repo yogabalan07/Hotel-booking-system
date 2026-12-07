@@ -1,0 +1,6 @@
+{
+  "name": "StayEase",
+  "description": "StayEase Hotel Booking Management System — browse curated hotels, reserve rooms, manage bookings, and administer properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
